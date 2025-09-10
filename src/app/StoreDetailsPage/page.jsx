@@ -1,6 +1,6 @@
 "use client"
 import Link from 'next/link';
-import { useRouter } from 'next/router';
+import { useRouter } from "next/navigation";
 import React, { useState } from 'react';
 import { FaMapMarkerAlt, FaPhone, FaClock, FaStar, FaTools, FaCalendarAlt, FaUser, FaMobileAlt } from 'react-icons/fa';
 
